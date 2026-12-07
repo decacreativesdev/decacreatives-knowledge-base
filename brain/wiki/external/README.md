@@ -15,5 +15,6 @@ Clients, partners and vendors Decacreatives deals with. All current clients came
 - [Garderie Fun Academy](garderie-fun-academy.md) - Green Horizon site on the WP Care plan, start unconfirmed
 - [Haskour CPA](haskour-cpa.md) - client, tax accountant, website and Microsoft intake automation
 - [Zag Plumbing](zag-plumbing.md) - WP Care client from Dec 2026, moving to SiteGround
+- [expertiz.ca](expertiz.md) - small client, WP Care approved, moving hosting to SiteGround
 
 Back to [the map](../README.md).

@@ -12,6 +12,49 @@ This file is **never loaded at session start**. It exists so `STATE.md` can stay
 
 The operation is one of `ingest`, `ask`, `brief`, `lint`, `decision`, `session`. The body is one to four bullets: what came in or was done, which pages changed (as real links), what was flagged, what is still open. The last five entries are `grep "^## \[" brain/wiki/LOG.md | head -5`.
 
+## [2026-12-08] ingest | expertiz.ca reply sent to Camille; estimate notes kept
+
+- Source: [sent note](../sources/2026/12/2026-12-08-note-madz-expertiz-reply-sent.md). Changed: [expertiz.ca](external/expertiz.md) (reply sent, held questions and checklist inputs), its [Tasks](tasks.md) row.
+- Flagged: none. Open: the estimate and migration checklist wait on the logins.
+
+## [2026-12-08] session | expertiz-reply-sent
+
+- Short session with Claude Code, with Madz at the keyboard. Recorded the sent reply and the estimate notes; lint clean.
+- Next: when the logins come, ask the held questions, write the migration checklist and send the estimate.
+
+## [2026-12-08] ingest | expertiz.ca public lookups
+
+- Source: [lookups](../sources/2026/12/2026-12-08-lookup-expertiz-public-dns-site.md). Changed: [expertiz.ca](external/expertiz.md), its [Tasks](tasks.md) row.
+- Flagged: WordPress 5.1.19 and Slider Revolution 5.2.6 are outdated, so the 7 to 9 h estimate may not hold; DNS at WHC, mailbox location unknown.
+
+## [2026-12-08] session | expertiz-public-lookup
+
+- Short session with Claude Code, with Madz at the keyboard. Recorded the public lookups; lint clean. Nothing open.
+
+## [2026-12-08] ingest | Camille's replies to 2026-12-07: Micheline lock-in, expertiz.ca, sample WP Care report
+
+- Sources: [WhatsApp 2026-12-04 to 2026-12-07](../sources/2026/12/2026-12-08-whatsapp-camille-madz-micheline-expertiz.md), [sample report citation](../sources/2026/12/2026-12-08-report-wp-care-sample-citation.md) (PDF stays in `docs-local/`).
+- New: [expertiz.ca](external/expertiz.md) (WP Care approved, hosting move to SiteGround); [Tasks](tasks.md) row for the move, owner [Madz](people/madz.md), due open. Changed: [WP Care](projects/wp-care-website-management.md) (sample report format, expertiz.ca row), [Micheline Paquette website](projects/micheline-paquette-website.md) (design lock-in meeting 2026-12-09, inferred), [Kat](people/kat.md), [Camille Malloch](people/camille-malloch.md), [Madz](people/madz.md), [Ocean Blue Residence](projects/ocean-blue-residence-benchmark-quote.md), [External](external/README.md), three [Tasks](tasks.md) rows (sample report removed from the waiting list).
+- Flagged: Camille quoted "7-8 hours" for expertiz.ca from the Zag Plumbing answer, which was 7 to 9 h for a Hostinger move; the sample is titled "Website Care Report", not the "WordPress Care Report" cover from 2026-11-09; "Hello Developers" branding and Quebec Solar get no pages (unconfirmed, another developer's work).
+- Open: Bitwarden, Zag Plumbing domain, IMR Group invoice and the 8 Haskour items still unanswered by 2026-12-07; expertiz.ca start month and price.
+
+## [2026-12-08] ingest | Haskour CPA confirmed; Micheline first designs (adopted 2026-12-04 session)
+
+- Source: [WhatsApp 2026-12-03 to 2026-12-04](../sources/2026/12/2026-12-04-whatsapp-camille-madz-haskour-micheline.md). Madz confirmed at the keyboard on 2026-12-08 ("my reply last Dec 4").
+- Changed: [Haskour CPA website](projects/haskour-cpa-website.md) (confirmed 2026-12-03), [Micheline Paquette website](projects/micheline-paquette-website.md) (first designs 2026-12-04), [Tasks](tasks.md) (Figma access row; waiting row corrected).
+- Flagged: Madz's 2026-12-04 reply called early Jan 2027 the hard deadline; Camille's 2026-11-25 date of 2027-01-15 stands.
+
+## [2026-12-08] session | whatsapp-camille-2026-12-04 (adopted)
+
+- Started 2026-12-04 12:03, adopted 2026-12-08 by 2026-12-08-camille-replies-2026-12-08. Intent: ingest the 2026-12-04 WhatsApp export.
+- Where it ended: all of the export filed; nothing open.
+
+## [2026-12-08] session | camille-replies-2026-12-08
+
+- Ran 2026-12-08 with Claude Code, with Madz at the keyboard. Intent: ingest WhatsApp export 12082026.md and the sample WP Care report; draft a reply to Camille.
+- Where it ended: ingest done, lint 0 errors (3 overdue warnings); reply drafted in chat, not sent.
+- Next: send the reply; wait on Bitwarden, Zag Plumbing domain, IMR Group invoice, the 8 Haskour items and the expertiz.ca logins.
+
 ## [2026-11-27] session | haskour-cpa-remote
 
 - Short session with Claude Code, with Madz at the keyboard. Intent: record the haskour-cpa repo remote and first commit.

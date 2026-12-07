@@ -18,12 +18,12 @@ This file loads into every session, so it stays roughly constant-size however la
 
 ## Lint Status
 
-2026-11-27 - lint: 0 error(s), 0 warning(s); inbox empty.
+2026-12-08 - lint: 0 error(s), 3 warning(s) (overdue tasks); inbox empty.
 
 ## Focus
 
 - Madz, due 2026-11-30: November reports for the two Haulage sites, waiting on Bitwarden - see [Tasks](brain/wiki/tasks.md)
-- Madz: waiting on Camille's replies to the 2026-11-27 WhatsApp round-up - see [Tasks](brain/wiki/tasks.md)
+- Madz: waiting on Camille - Bitwarden, Zag domain, IMR invoice, Haskour 8 items, expertiz.ca logins - see [Tasks](brain/wiki/tasks.md)
 - Confirm whether timelines and add-ons reached Camille - see [Tasks](brain/wiki/tasks.md)
 
 ## Blockers
@@ -34,9 +34,9 @@ This file loads into every session, so it stays roughly constant-size however la
 
 | Session | Intent | Log entry |
 |---|---|---|
-| 2026-11-09-camille-catch-up | Camille catch-up, WP Care invoices and Haskour quotes sent | [log 2026-11-27](brain/wiki/LOG.md) |
-| 2026-11-27-haskour-cpa-repo-setup | Haskour CPA repo set up; quote amounts and build approach recorded | [log 2026-11-27](brain/wiki/LOG.md) |
-| 2026-11-27-haskour-cpa-remote | haskour-cpa remote and first commit recorded | [log 2026-11-27](brain/wiki/LOG.md) |
+| 2026-12-08-expertiz-reply-sent | expertiz.ca reply sent; estimate and checklist notes kept | [log 2026-12-08](brain/wiki/LOG.md) |
+| 2026-12-08-expertiz-public-lookup | expertiz.ca public DNS and site lookups recorded | [log 2026-12-08](brain/wiki/LOG.md) |
+| 2026-12-08-camille-replies-2026-12-08 | Camille's 2026-12-05 to 2026-12-07 replies, expertiz.ca, sample WP Care report; also closed the 2026-12-04 session | [log 2026-12-08](brain/wiki/LOG.md) |
 
 ## Active Decisions
 
