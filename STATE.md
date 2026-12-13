@@ -18,7 +18,7 @@ This file loads into every session, so it stays roughly constant-size however la
 
 ## Lint Status
 
-2026-12-08 - lint: 0 error(s), 3 warning(s) (overdue tasks); inbox empty.
+2026-12-13 - lint: 0 error(s), 3 warning(s) (overdue tasks); inbox empty.
 
 ## Focus
 
@@ -44,7 +44,7 @@ This file loads into every session, so it stays roughly constant-size however la
 |------|----------|-----------|
 | 2026-10-28 | Perspective `both`: wiki org-wide, brief filtered to the operator | operator, setup |
 | 2026-10-28 | Standard stack: SiteGround + WordPress + Elementor Pro | operator's org description |
-| 2026-11-25 | Deadlines: Indusolutions end Dec (Jan fine, no hard date); Micheline hard 2027-01-15; Haskour CPA hard 2027-02-15; other projects pushed to 2027 | Camille, WhatsApp |
+| 2026-11-25 | Deadlines: Indusolutions end Dec (Jan fine, no hard date); Micheline hard 2027-01-15; Haskour CPA hard 2027-02-15, revised 2026-12-10 to 2027-01-31; other projects pushed to 2027 | Camille, WhatsApp |
 | 2026-10-28 | Each client site has its own repo under `repos/`, never committed here | operator, setup |
 | 2026-11-01 | Camille holds the sheet prices, not the 2026-10-28 drafts | [sheets sent](brain/wiki/decisions/2026-11-01-quote-sheets-sent.md) |
 | 2026-11-24 | WP Care is USD 20 per site per month, reports on the last day of each month, Madz owns it | [WP Care](brain/wiki/projects/wp-care-website-management.md) |

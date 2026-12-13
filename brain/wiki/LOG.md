@@ -12,6 +12,78 @@ This file is **never loaded at session start**. It exists so `STATE.md` can stay
 
 The operation is one of `ingest`, `ask`, `brief`, `lint`, `decision`, `session`. The body is one to four bullets: what came in or was done, which pages changed (as real links), what was flagged, what is still open. The last five entries are `grep "^## \[" brain/wiki/LOG.md | head -5`.
 
+## [2026-12-13] ingest | expertiz.ca quote spreadsheets built
+
+- Built in `docs-local/quotations/` (not committed): as-is move 10 h (USD 200), updates 20 h (USD 400), Zag Plumbing format. Changed: [expertiz.ca](external/expertiz.md), its quote row in [Tasks](tasks.md). Not sent.
+
+## [2026-12-13] ingest | expertiz.ca feasibility for 2026-12-31 and draft quotes
+
+- Source: [lookups](../sources/2026/12/2026-12-13-lookup-siteground-php-wordpress-compat.md) plus the hosting and WordPress findings already filed.
+- Changed: [expertiz.ca](external/expertiz.md) - feasible with four conditions; draft quotes 10 h (USD 200) and 20 h (USD 400), not sent.
+- Flagged: PHP 7.4 on SiteGround to confirm in the account; plugin compatibility on PHP 7.4 unproven until the test copy.
+
+## [2026-12-13] ingest | Reply sent on expertiz.ca; Tuesday meeting moved to 4pm
+
+- Source: [WhatsApp 2026-12-13 4:37 to 5:00 PM](../sources/2026/12/2026-12-13-whatsapp-camille-madz-meeting-4pm-quotes.md).
+- Changed: [expertiz.ca](external/expertiz.md); [Tasks](tasks.md): new row for the two quotations and IT questions, due 2026-12-16; Micheline briefing moved to 4pm Tuesday 2026-12-15, Perth time, the same as Philippine time.
+- Flagged: Camille has not yet said yes to the Wednesday quote date in the export.
+
+## [2026-12-13] ingest | expertiz.ca answers: move as-is; Bitwarden working (done)
+
+- Source: [WhatsApp 2026-12-13 afternoon](../sources/2026/12/2026-12-13-whatsapp-camille-madz-expertiz-answers-bitwarden.md) (a Bitwarden phrase redacted at capture).
+- New: [decision](decisions/2026-12-13-expertiz-move-as-is.md) (accepted: as-is by end of Dec, updates Jan or Feb 2027, two invoices). Changed: [expertiz.ca](external/expertiz.md), [Decisions](decisions/README.md), [Tasks](tasks.md): expertiz.ca row due 2026-12-31; Bitwarden completed and removed from the waiting row (owner [Madz](people/madz.md)); Haulage rows unblocked; Micheline briefing 5pm Tuesday 2026-12-15.
+- Flagged: SiteGround PHP support for WordPress 5.1.19 unchecked; "5pm" is in Camille's time zone, which one not stated.
+
+## [2026-12-13] ingest | Bitwarden confirmation asked of Camille
+
+- Source: [note](../sources/2026/12/2026-12-13-note-madz-bitwarden-confirm-asked.md). Changed: the Bitwarden waiting row in [Tasks](tasks.md).
+
+## [2026-12-13] ingest | Bitwarden invite accepted
+
+- Source: [note](../sources/2026/12/2026-12-13-note-madz-bitwarden-accepted.md). Changed: the Bitwarden waiting row in [Tasks](tasks.md). Open: Camille to confirm Madz in the organisation.
+
+## [2026-12-13] ingest | Camille's emails: Micheline build timeline, expertiz.ca email question
+
+- Sources: [Micheline timeline](../sources/2026/12/2026-12-13-email-camille-micheline-timeline.md) (2026-12-10), [expertiz.ca email](../sources/2026/12/2026-12-13-email-camille-expertiz-hosting-info.md) (2026-12-09); PDFs stay in `docs-local/emails/`.
+- Changed: [Micheline Paquette website](projects/micheline-paquette-website.md) (build 2026-12-14 to 2026-12-25, ready 2027-01-08, launch 2027-01-11), [Projects](projects/README.md), [Tasks](tasks.md) (new row: confirm timeline and book time, due 2026-12-15, inferred), [expertiz.ca](external/expertiz.md) (email question, answered by the 2026-12-13 WhatsApp).
+- Flagged: overcommitment - Madz holds the Micheline build to 2026-12-25 and the expertiz.ca move by 2026-12-31, alongside full-time work; briefing moved one day into the build window; FTP username redacted at capture.
+
+## [2026-12-13] ingest | expertiz.ca first findings sent to Camille; Bitwarden resend asked
+
+- Sources: [reply text](../sources/2026/12/2026-12-13-note-madz-expertiz-update-reply.md), [sent note](../sources/2026/12/2026-12-13-note-madz-expertiz-update-sent.md).
+- Changed: [expertiz.ca](external/expertiz.md), two [Tasks](tasks.md) rows (expertiz.ca now waiting on Camille's answers; Bitwarden resend).
+- Flagged: whether the final wording suggestions were applied is not stated; the sent text may differ slightly from the captured draft.
+
+## [2026-12-13] ingest | expertiz.ca WordPress admin findings
+
+- Source: [screenshots](../sources/2026/12/2026-12-13-screenshots-expertiz-wordpress-admin.md) (images stay in `docs-local/`).
+- Changed: [expertiz.ca](external/expertiz.md) - WordPress 5.1.19, PHP 7.2.34, 6 plugin updates, WPBakery and Slider Revolution not activated.
+- Flagged: InfiniteWP Client means someone manages the site remotely; unknown who.
+
+## [2026-12-13] ingest | expertiz.ca hosting panel findings
+
+- Source: [screenshots](../sources/2026/12/2026-12-13-screenshots-expertiz-hosting-panel.md) (images stay in `docs-local/`).
+- Changed: [expertiz.ca](external/expertiz.md) - PHP 7.2, 3.46 GB disk, 22.28 MB databases, 2 domains, no real mailboxes.
+- Flagged: 3.44 GB unexplained; staging domain expertiz.staging.mxo.website and Agence MXO (account contact) unknown, no page.
+
+## [2026-12-13] ingest | expertiz.ca email run by the client's IT
+
+- Source: [WhatsApp 2026-12-11 to 2026-12-13](../sources/2026/12/2026-12-13-whatsapp-camille-madz-expertiz-email-it.md).
+- Changed: [expertiz.ca](external/expertiz.md) - emails managed by the client's IT, who likely control the domain; they will point it at SiteGround.
+- Flagged: "I believe" on domain control, unconfirmed. Meeting moved to Tuesday 2026-12-15 at Madz's request; time still to give Camille, who flies 10am to 2pm that day (day inferred).
+
+## [2026-12-13] ingest | expertiz.ca logins work; Bitwarden invite still pending
+
+- Sources: [access note](../sources/2026/12/2026-12-13-note-madz-expertiz-access-bitwarden.md), [WhatsApp 2026-12-09 to 2026-12-11](../sources/2026/12/2026-12-11-whatsapp-camille-madz-priorities-expertiz.md).
+- Changed: [expertiz.ca](external/expertiz.md) (access, 2026-12-31 client request), its [Tasks](tasks.md) row (waiting to open).
+- Flagged: credentials were sent in WhatsApp, not only Bitwarden; nothing stored here. Open: Bitwarden invite to be re-sent by Camille.
+
+## [2026-12-11] ingest | Haskour CPA deadline revised to 2027-01-31
+
+- Source: [WhatsApp 2026-12-09 to 2026-12-11](../sources/2026/12/2026-12-11-whatsapp-camille-madz-priorities-expertiz.md). Camille, 2026-12-10: "his deadline is 31 Jan"; design ready end of Dec 2026, build in January.
+- Changed: [Haskour CPA website](projects/haskour-cpa-website.md) (due 2027-01-31, revision flagged), [Projects](projects/README.md), `STATE.md` Active Decisions.
+- Flagged: supersedes 2027-02-15 (2026-11-25); year 2027 inferred. The rest of the export (Bitwarden, expertiz.ca, Micheline meeting, priorities, WP Care start) is captured but not yet filed.
+
 ## [2026-12-08] ingest | expertiz.ca reply sent to Camille; estimate notes kept
 
 - Source: [sent note](../sources/2026/12/2026-12-08-note-madz-expertiz-reply-sent.md). Changed: [expertiz.ca](external/expertiz.md) (reply sent, held questions and checklist inputs), its [Tasks](tasks.md) row.

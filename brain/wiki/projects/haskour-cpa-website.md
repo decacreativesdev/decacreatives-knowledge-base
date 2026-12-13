@@ -2,9 +2,10 @@
 type: project
 status: active
 owner: Madz
-due: 2027-02-15
-updated: 2026-12-08
+due: 2027-01-31
+updated: 2026-12-11
 sources:
+  - ../../sources/2026/12/2026-12-11-whatsapp-camille-madz-priorities-expertiz.md
   - ../../sources/2026/12/2026-12-04-whatsapp-camille-madz-haskour-micheline.md
   - ../../sources/2026/11/2026-11-27-note-madz-haskour-quotes-detail.md
   - ../../sources/2026/11/2026-11-27-note-madz-haskour-quotes-sent.md
@@ -19,6 +20,7 @@ New client [Haskour CPA](../external/haskour-cpa.md), brought in by [Camille Mal
 - **Confirmed (2026-12-03):** Camille told Madz on WhatsApp that "Haskour is confirmed for the pipeline" and thanked them for the quick prices. Which quote amounts and extras the client accepted was not said. [WhatsApp](../../sources/2026/12/2026-12-04-whatsapp-camille-madz-haskour-micheline.md)
 - **Goal:** brand refresh, premium website and a Microsoft-based client intake form, all live before tax season opens on 2027-03-01.
 - **Timeline:** kickoff 2026-12-07; Camille finishes designs by end of Dec 2026; hard deadline 2027-02-15, built, tested and live. Madz builds at their own pace.
+- **Deadline revised (2026-12-10):** Camille now gives "his deadline is 31 Jan" (2027-01-31, year inferred). She expects the design ready by end of Dec 2026, leaving Madz all of January to build. Ranked third, after Micheline and expertiz.ca. _(Supersedes the 2027-02-15 hard deadline from 2026-11-25.)_ [WhatsApp](../../sources/2026/12/2026-12-11-whatsapp-camille-madz-priorities-expertiz.md)
 - **Website:** premium but simple, layout modelled on mnp.ca. The client portal stays on the firm's external tax software; the site links out to it.
 - **Intake and automation:** one Microsoft Form following the Canadian personal tax questionnaire, with document upload, behind an email gate. Completed forms and tax slips should file themselves into SharePoint. Priced separately from the website.
 - **Brand refresh:** new CPA name, due in about 2 weeks from 2026-11-25 (to confirm with the client), and a slight logo refresh. Camille's side.
