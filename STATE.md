@@ -22,11 +22,9 @@ This file loads into every session, so it stays roughly constant-size however la
 
 ## Focus
 
-- Madz, due 2026-11-30: November reports for the two Haulage sites, waiting on Bitwarden - see [Tasks](brain/wiki/tasks.md)
-- Madz: waiting on Camille - Bitwarden, Zag domain, IMR invoice, Haskour 8 items, expertiz.ca logins - see [Tasks](brain/wiki/tasks.md)
-- Madz, due 2026-12-20: first desktop Micheline build on staging, for Camille's client review 2026-12-21 - see [Tasks](brain/wiki/tasks.md)
-- Madz, due 2026-12-31: expertiz.ca move, waiting on Camille's OK by 2026-12-18 (quotes and Haskour reply sent 2026-12-16) - see [Tasks](brain/wiki/tasks.md)
-- Confirm whether timelines and add-ons reached Camille - see [Tasks](brain/wiki/tasks.md)
+- Year end, in order (see [Tasks](brain/wiki/tasks.md)): 12-17 SiteGround code, Elementor Pro licence, PHP 7.4 check; 12-17 to 12-20 Micheline first desktop build ([Canvas](repos/micheline-paquette/prompts/first-desktop-build.md)); 12-18 Camille's expertiz.ca OK; 12-21 client review; 12-21 to 12-26 expertiz.ca test copy; 12-27 to 12-30 domain switch; 12-24 and 12-25 off
+- Madz, overdue: November WP Care reports for the two Haulage sites - see [Tasks](brain/wiki/tasks.md)
+- Madz: waiting on Camille - Zag domain, IMR invoice, Haskour 8 items - see [Tasks](brain/wiki/tasks.md)
 
 ## Blockers
 
@@ -36,9 +34,9 @@ This file loads into every session, so it stays roughly constant-size however la
 
 | Session | Intent | Log entry |
 |---|---|---|
+| 2026-12-16-year-end-plan | Year-end plan filed; Micheline build readied for 2026-12-17 | [log 2026-12-16](brain/wiki/LOG.md) |
+| 2026-12-15-micheline-meeting-prep | Micheline onboarding ingested; Haskour form reply and expertiz.ca quotes sent | [log 2026-12-16](brain/wiki/LOG.md) |
 | 2026-12-08-expertiz-reply-sent | expertiz.ca reply sent; estimate and checklist notes kept | [log 2026-12-08](brain/wiki/LOG.md) |
-| 2026-12-08-expertiz-public-lookup | expertiz.ca public DNS and site lookups recorded | [log 2026-12-08](brain/wiki/LOG.md) |
-| 2026-12-08-camille-replies-2026-12-08 | Camille's 2026-12-05 to 2026-12-07 replies, expertiz.ca, sample WP Care report; also closed the 2026-12-04 session | [log 2026-12-08](brain/wiki/LOG.md) |
 
 ## Active Decisions
 

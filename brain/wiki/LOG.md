@@ -12,6 +12,31 @@ This file is **never loaded at session start**. It exists so `STATE.md` can stay
 
 The operation is one of `ingest`, `ask`, `brief`, `lint`, `decision`, `session`. The body is one to four bullets: what came in or was done, which pages changed (as real links), what was flagged, what is still open. The last five entries are `grep "^## \[" brain/wiki/LOG.md | head -5`.
 
+## [2026-12-16] session | year-end-plan
+
+- Ran 2026-12-16 23:25 to close with Claude Code, Madz at the keyboard (inferred). Intent: year-end plan in the brain; ready the Micheline build for 2026-12-17.
+- Touched: [Tasks](tasks.md), this log, `STATE.md`, [WP Care website management](projects/wp-care-website-management.md), two notes (`2026-12-16-note-madz-wp-care-december-reports.md`, `2026-12-16-note-madz-siteground-wp-care-asked.md`). In `repos/micheline-paquette/`: design spec, build Canvas, citations, flags, `AGENTS.md` and `STATE.md` - to be committed on a branch there.
+- Where it ended: year-end tasks and Focus filed; Camille asked (WhatsApp, 2026-12-16) whether the December WP Care reports can go in the first week of January, and told of the SiteGround login 2026-12-17. Lint 0 errors.
+- Next: build day 1 per the [Canvas](../../repos/micheline-paquette/prompts/first-desktop-build.md); Elementor Pro licence and MP263 question for Camille; update the reports due date on her answer; close the stale 2026-12-11 session.
+
+## [2026-12-16] ingest | December WP Care reports due 2026-12-31
+
+- Source: [note](../sources/2026/12/2026-12-16-note-madz-wp-care-december-reports.md). Changed: [Tasks](tasks.md), [WP Care website management](projects/wp-care-website-management.md).
+- Flagged: overcommitment - [Madz](people/madz.md) also owns the expertiz.ca move due 2026-12-31; a first-week-of-January date is unconfirmed (no source found).
+
+## [2026-12-16] ingest | Year-end plan and Micheline build readied
+
+- Sources: the [call transcript](../sources/2026/12/2026-12-16-meeting-camille-madz-micheline-onboarding-transcript.md), [design blueprint](../sources/2026/12/2026-12-16-design-camille-micheline-blueprint-citation.md), [expertiz.ca sent note](../sources/2026/12/2026-12-16-note-madz-expertiz-quotes-sent.md), [PHP lookup](../sources/2026/12/2026-12-16-lookup-siteground-php-74-blog.md).
+- Changed: [Tasks](tasks.md) - added SiteGround code and Elementor Pro licence (2026-12-17), PHP 7.4 check (2026-12-17), Camille's expertiz.ca OK (2026-12-18), expertiz.ca test copy (2026-12-26); `STATE.md` Focus. In `repos/micheline-paquette/` (not committed here): design spec, build Canvas, citations, superseded flags, `AGENTS.md` corrections.
+- Flagged: no WP Care December report row although reports fall on the last day of each month; "everything else pushed to January" may cover it - asked.
+
+## [2026-12-16] session | micheline-meeting-prep
+
+- Ran 2026-12-15 15:42 to 2026-12-16 with Claude Code, Madz at the keyboard (inferred). Intent: prepare the Micheline onboarding with Camille, then ingest the call, the design and the WhatsApp exports; reply on Haskour's form notes; send the expertiz.ca quotes.
+- Touched: 10 sources under `brain/sources/2026/12/2026-12-16-*`, [Micheline Paquette website](projects/micheline-paquette-website.md), [Haskour CPA website](projects/haskour-cpa-website.md), [expertiz.ca](external/expertiz.md), [Madz](people/madz.md), [Micheline scope and billing](decisions/2026-12-16-micheline-scope-and-billing.md), [Decisions](decisions/README.md), [Tasks](tasks.md), this log, `STATE.md`; committed as `cb707f0`. Outside the brain: `docs-local/quotations/expertiz-*.xlsx` and `docs-local/specs/expertiz-ca/feasibility-and-quotes.md` (not committed).
+- Where it ended: Haskour reply sent and approved by Camille; expertiz.ca quotes (up to 14 h and 26 h) and IT questions sent 2026-12-16; lint 0 errors.
+- Next: Micheline first desktop build by 2026-12-20; Camille's expertiz.ca OK by 2026-12-18; confirm PHP 7.4 in the SiteGround account; Camille to confirm the Micheline deadline and billing ([scope and billing](decisions/2026-12-16-micheline-scope-and-billing.md)). Stale session 2026-12-11-camille-replies-2026-12-11 still to adopt or close.
+
 ## [2026-12-16] ingest | expertiz.ca quotes and IT questions sent to Camille
 
 - Source: [sent note](../sources/2026/12/2026-12-16-note-madz-expertiz-quotes-sent.md). Completed and removed from [Tasks](tasks.md): "Send Camille the two expertiz.ca quotations ... and the questions for the client's IT" (owner [Madz](people/madz.md)), sent on the promised date. Changed: [expertiz.ca](external/expertiz.md), the move row in [Tasks](tasks.md).
