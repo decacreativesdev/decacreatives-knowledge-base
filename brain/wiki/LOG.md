@@ -12,6 +12,34 @@ This file is **never loaded at session start**. It exists so `STATE.md` can stay
 
 The operation is one of `ingest`, `ask`, `brief`, `lint`, `decision`, `session`. The body is one to four bullets: what came in or was done, which pages changed (as real links), what was flagged, what is still open. The last five entries are `grep "^## \[" brain/wiki/LOG.md | head -5`.
 
+## [2026-12-16] ingest | expertiz.ca quotes and IT questions sent to Camille
+
+- Source: [sent note](../sources/2026/12/2026-12-16-note-madz-expertiz-quotes-sent.md). Completed and removed from [Tasks](tasks.md): "Send Camille the two expertiz.ca quotations ... and the questions for the client's IT" (owner [Madz](people/madz.md)), sent on the promised date. Changed: [expertiz.ca](external/expertiz.md), the move row in [Tasks](tasks.md).
+
+## [2026-12-16] ingest | Camille OKs the Haskour reply; asks for expertiz.ca IT questions before the holidays
+
+- Source: [WhatsApp](../sources/2026/12/2026-12-16-whatsapp-camille-madz-haskour-ok-expertiz-it.md). Changed: [Haskour CPA website](projects/haskour-cpa-website.md), [expertiz.ca](external/expertiz.md).
+- Flagged: the domain switch window 2026-12-27 to 2026-12-30 may fall in the client IT's holiday closure.
+
+## [2026-12-16] ingest | SiteGround still offers PHP 7.4
+
+- Source: [lookup](../sources/2026/12/2026-12-16-lookup-siteground-php-74-blog.md). Changed: [expertiz.ca](external/expertiz.md). Flagged: new sites default to PHP 8.4 and Managed PHP auto-upgrades from early 2027 - set 7.4 manually; account check still to do.
+
+## [2026-12-16] ingest | expertiz.ca quotes get buffers
+
+- Source: [note](../sources/2026/12/2026-12-16-note-madz-expertiz-quote-buffers.md). Changed: [expertiz.ca](external/expertiz.md), its quote row in [Tasks](tasks.md); spreadsheets in `docs-local/quotations/` (not committed): A 10 to 14 h (USD 280), B 20 to 26 h (USD 520).
+- Flagged: still not sent - PHP 7.4 on SiteGround to confirm 2026-12-17; the 2026-12-16 promised date slips a day.
+
+## [2026-12-16] ingest | Haskour form reply sent to Camille
+
+- Source: [sent note](../sources/2026/12/2026-12-16-note-madz-haskour-forms-reply-sent.md). Completed and removed from [Tasks](tasks.md): "Reply to Camille on Haskour's two form notes" (owner [Madz](people/madz.md)). Changed: [Haskour CPA website](projects/haskour-cpa-website.md).
+
+## [2026-12-16] ingest | Micheline onboarding call, design blueprint, deadline may move; Haskour form notes checked
+
+- Sources: [call transcript](../sources/2026/12/2026-12-16-meeting-camille-madz-micheline-onboarding-transcript.md) (local machine transcript of Madz's phone recording, 2026-12-15), [design blueprint](../sources/2026/12/2026-12-16-design-camille-micheline-blueprint-citation.md), [WhatsApp](../sources/2026/12/2026-12-16-whatsapp-camille-madz-onboarding-haskour-forms.md), [deadline note](../sources/2026/12/2026-12-16-note-madz-micheline-deadline-end-jan.md), [Haskour lookup](../sources/2026/12/2026-12-16-lookup-haskour-forms-upload-sin.md).
+- Changed: [Micheline Paquette website](projects/micheline-paquette-website.md), [Haskour CPA website](projects/haskour-cpa-website.md), [Madz](people/madz.md), new open decision [Micheline scope and billing](decisions/2026-12-16-micheline-scope-and-billing.md) and [Decisions](decisions/README.md), [Tasks](tasks.md): done - "Confirm Camille's Micheline build timeline" (Madz, call held 2026-12-15); superseded - "Give Madz access to the Micheline Figma" (design is a Claude artifact, shared 2026-12-15); added Haskour reply (2026-12-16), Micheline first build (2026-12-20), Camille's feedback (2027-01-04).
+- Flagged: Micheline deadline may move to the last week of Jan up to 2027-01-31, unconfirmed, contradicting the 2027-01-15 event in the 2026-12-10 email; then due the same day as Haskour CPA (Madz owns both). Five-page design vs the USD 1,380 two-page quote; hourly invoicing. Haskour 2026-11-27 build approach overstated per-client upload links - corrected. "Everything else pushed to January" may cover the overdue WP Care November reports - not changed. Live session 2026-12-11-camille-replies-2026-12-11 also lists these pages.
+
 ## [2026-12-13] ingest | expertiz.ca quote spreadsheets built
 
 - Built in `docs-local/quotations/` (not committed): as-is move 10 h (USD 200), updates 20 h (USD 400), Zag Plumbing format. Changed: [expertiz.ca](external/expertiz.md), its quote row in [Tasks](tasks.md). Not sent.

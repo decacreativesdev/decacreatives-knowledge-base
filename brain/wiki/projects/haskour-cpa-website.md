@@ -3,8 +3,12 @@ type: project
 status: active
 owner: Madz
 due: 2027-01-31
-updated: 2026-12-11
+updated: 2026-12-16
 sources:
+  - ../../sources/2026/12/2026-12-16-whatsapp-camille-madz-haskour-ok-expertiz-it.md
+  - ../../sources/2026/12/2026-12-16-note-madz-haskour-forms-reply-sent.md
+  - ../../sources/2026/12/2026-12-16-whatsapp-camille-madz-onboarding-haskour-forms.md
+  - ../../sources/2026/12/2026-12-16-lookup-haskour-forms-upload-sin.md
   - ../../sources/2026/12/2026-12-11-whatsapp-camille-madz-priorities-expertiz.md
   - ../../sources/2026/12/2026-12-04-whatsapp-camille-madz-haskour-micheline.md
   - ../../sources/2026/11/2026-11-27-note-madz-haskour-quotes-detail.md
@@ -27,6 +31,10 @@ New client [Haskour CPA](../external/haskour-cpa.md), brought in by [Camille Mal
 - **Marketing:** Green Horizon 10-video package, a monthly newsletter article with 5 social posts, and a January office photo shoot; campaign on Instagram and LinkedIn in the last 2 weeks of Feb 2027. Camille's side.
 - **Two quotes wanted from Madz,** website and automation, by Monday morning 2026-11-30. Madz replied on 2026-11-25 aiming for "EOD tomorrow"; sent by 2026-11-27 ([sent note](../../sources/2026/11/2026-11-27-note-madz-haskour-quotes-sent.md)).
 - **Camille's questions for Madz:** can Microsoft Forms take file uploads natively, or does it need custom code; would the site be hosted on Microsoft Azure with WordPress and Elementor Pro. Answered in the build approach sent 2026-11-27: Forms cannot take uploads from people outside the firm, so clients get an emailed upload link to SharePoint, set up with Power Automate; SiteGround instead of Azure, with Azure as an extra. [detail note](../../sources/2026/11/2026-11-27-note-madz-haskour-quotes-detail.md)
+- **Client's form notes (2026-12-15):** Haskour asked for security on client uploads of tax documents, and whether Microsoft Forms allows a SIN field. Camille asked for a quick answer. [WhatsApp](../../sources/2026/12/2026-12-16-whatsapp-camille-madz-onboarding-haskour-forms.md)
+- **Checked 2026-12-16:** a per-client upload link created by the flow, as the 2026-11-27 build approach described, has no documented Microsoft API. The feasible base is one upload-only SharePoint file request link per tax season, emailed by the flow: uploaders type their name and cannot see the folder; needs "Anyone" links allowed on that site; staff sort the files. A private per-client folder opened by an email code needs guest setup and testing - treat as the USD 300 login extra. Forms can block forms that look like they collect sensitive data, so the SIN stays out of the form. _(Corrects the 2026-11-27 answer that slips go "straight into that client's own folder".)_ [lookup](../../sources/2026/12/2026-12-16-lookup-haskour-forms-upload-sin.md)
+- **Reply sent (2026-12-16):** Madz emailed Camille the upload and SIN answers above, in plain English, for her to pass on; asked again for the questionnaire and a Microsoft 365 test login, and whether the tax portal takes uploads. [sent note](../../sources/2026/12/2026-12-16-note-madz-haskour-forms-reply-sent.md)
+- **Camille approved (2026-12-16, 11:17 AM):** "I've just read over and that looks good!" [WhatsApp](../../sources/2026/12/2026-12-16-whatsapp-camille-madz-haskour-ok-expertiz-it.md)
 - **Waiting on Camille:** 8 items asked in the build approach - see [open choices](../decisions/2026-11-27-haskour-cpa-open-choices.md).
 
 Back to [Projects](README.md).

@@ -18,12 +18,14 @@ This file loads into every session, so it stays roughly constant-size however la
 
 ## Lint Status
 
-2026-12-13 - lint: 0 error(s), 3 warning(s) (overdue tasks); inbox empty.
+2026-12-16 - lint: 0 error(s), 4 warning(s) (3 overdue tasks, 1 stale session 2026-12-11); inbox empty.
 
 ## Focus
 
 - Madz, due 2026-11-30: November reports for the two Haulage sites, waiting on Bitwarden - see [Tasks](brain/wiki/tasks.md)
 - Madz: waiting on Camille - Bitwarden, Zag domain, IMR invoice, Haskour 8 items, expertiz.ca logins - see [Tasks](brain/wiki/tasks.md)
+- Madz, due 2026-12-20: first desktop Micheline build on staging, for Camille's client review 2026-12-21 - see [Tasks](brain/wiki/tasks.md)
+- Madz, due 2026-12-31: expertiz.ca move, waiting on Camille's OK by 2026-12-18 (quotes and Haskour reply sent 2026-12-16) - see [Tasks](brain/wiki/tasks.md)
 - Confirm whether timelines and add-ons reached Camille - see [Tasks](brain/wiki/tasks.md)
 
 ## Blockers
@@ -44,7 +46,7 @@ This file loads into every session, so it stays roughly constant-size however la
 |------|----------|-----------|
 | 2026-10-28 | Perspective `both`: wiki org-wide, brief filtered to the operator | operator, setup |
 | 2026-10-28 | Standard stack: SiteGround + WordPress + Elementor Pro | operator's org description |
-| 2026-11-25 | Deadlines: Indusolutions end Dec (Jan fine, no hard date); Micheline hard 2027-01-15; Haskour CPA hard 2027-02-15, revised 2026-12-10 to 2027-01-31; other projects pushed to 2027 | Camille, WhatsApp |
+| 2026-11-25 | Deadlines: Indusolutions end Dec (Jan fine, no hard date); Micheline hard 2027-01-15, may extend to last week of Jan up to 2027-01-31 (2026-12-15, unconfirmed); Haskour CPA hard 2027-02-15, revised 2026-12-10 to 2027-01-31; other projects pushed to 2027 | Camille, WhatsApp |
 | 2026-10-28 | Each client site has its own repo under `repos/`, never committed here | operator, setup |
 | 2026-11-01 | Camille holds the sheet prices, not the 2026-10-28 drafts | [sheets sent](brain/wiki/decisions/2026-11-01-quote-sheets-sent.md) |
 | 2026-11-24 | WP Care is USD 20 per site per month, reports on the last day of each month, Madz owns it | [WP Care](brain/wiki/projects/wp-care-website-management.md) |
